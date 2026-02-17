@@ -8,3 +8,4 @@ langchain-pinecone
 pinecone[grcp]
 python-dotenv
 pypdf
+-e .
